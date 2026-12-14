@@ -7,3 +7,7 @@ return [
     'utilisateur' => 'VOTRE_UTILISATEUR',
     'mot_de_passe' => '',
 ];
+$serveur = "localhost";
+$nomBDD = "campus_activites";
+$utilisateur = "root";
+$motDePasse = "";
