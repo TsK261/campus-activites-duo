@@ -17,9 +17,8 @@ require __DIR__ . '/../src/inclusions/entete.php';
     foreach ($activites as $activite) {
         echo "<div class='card mb-3'><div class='card-body'>";
         echo "<h2 class='h5'>" . htmlspecialchars($activite["titre"], ENT_QUOTES, "UTF-8") . "</h2>";
-        echo "<p>" . htmlspecialchars($activite["date_activite"], ENT_QUOTES, "UTF-8")
-           . " – " . htmlspecialchars($activite["lieu"], ENT_QUOTES, "UTF-8") . "</p>";
-        echo "<a class='btn btn-primary' href='activite.php?id=" . (int) $activite["id"] . "'>Voir la fiche</a>";
+ echo "<p>" . htmlspecialchars($activite["date_activite"], ENT_QUOTES, "UTF-8")
+           . " – " . htmlspecialchars($activite["lieu"], ENT_QUOTES, "UTF-8") . "</p> echo "<a class='btn btn-primary' href='activite.php?id=" . (int) $activite["id"] . "'>Voir la fiche</a>";
         echo "</div></div>";
     }
 }

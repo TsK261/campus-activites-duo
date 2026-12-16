@@ -1,5 +1,5 @@
 <?php
-
+require_once "bdd.php";
 function connecterBase(): PDO
 {
     $fichier = __DIR__ . '/../../config/connexion.local.php';
